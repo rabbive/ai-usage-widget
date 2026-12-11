@@ -10,12 +10,12 @@
     "extra_tokens": "30B",
     "extra_used_pct": 0,
     "note": "Free weekly limit. Additional 31B tokens never expire.",
-    "pct_left": 3,
-    "pct_used": 97,
+    "pct_left": 0,
+    "pct_used": 100,
     "plan": "Free",
     "resets_at": "2026-12-12T08:52:00+05:30",
     "resets_label": "12 Dec, 8:52 AM IST"
   },
-  "updated_at": "2026-12-10T09:42:03.438169+05:30",
-  "updated_at_ist": "10 Dec 2026, 9:42 AM IST"
+  "updated_at": "2026-12-11T09:42:07.856735+05:30",
+  "updated_at_ist": "11 Dec 2026, 9:42 AM IST"
 }
